@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bp1omsf3k3yth"]
+
+[ext_resource type="Script" uid="uid://bi1xpwg2pi6n7" path="res://scene/win_screen.gd" id="1_l2arl"]
+
+[node name="win_screen" type="Control" unique_id=2065810043]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_l2arl")
+
+[node name="Label" type="Label" parent="." unique_id=795356018]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(1, 0.5176471, 0, 1)
+text = "YOU WIN !!!"
+horizontal_alignment = 1
+vertical_alignment = 1
